@@ -1,7 +1,8 @@
 Instalação de pacotes nescessários a programação da stm32f4 discovery kit
 ================
 
-1. Informações Gerais
+
+# 1. Informações Gerais
 ---------------------
 
 Este guia de instalação se baseia no guia do [MCU GNU Eclipse](https://gnu-mcu-eclipse.github.io/install/), que está em constante evolução. Qualquer problema, volte ao guia original do MCU GNU eclipse.
