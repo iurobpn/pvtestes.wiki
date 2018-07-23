@@ -11,7 +11,7 @@ Este guia de instalação se baseia no guia do [MCU GNU Eclipse](https://gnu-mcu
 
 Estes guia tenta guiar a instalação de modo simples e a evitar erros comuns, mas há outras maneiras de instalação e configurão.
 
-2. Instalação e configuração do gcc arm toolchain.
+# 2. Instalação e configuração do gcc arm toolchain.
 --------------------------------------------------
 
 Instale o pacote build-essential, e se for instalar o eclipse, instale o pacote java.
@@ -60,7 +60,7 @@ This is free software; see the source for copying conditions.  There is NO
 warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 ```
 
-3. Instalação do openocd
+# 3. Instalação do openocd
 ------------------------
 
 O link de instalação original do openocd é <https://gnu-mcu-eclipse.github.io/openocd/install/>. Siga a seção gnu/linux. O download pode ser feito em <https://github.com/gnu-mcu-eclipse/openocd/releases>. Escolher a versão linux 64 bits, a atual é a centos64, mas poderá ser debian64 ou ubuntu64, ou outra no futuro.
@@ -156,7 +156,7 @@ Info : stm32f4x.cpu: hardware has 6     breakpoints, 4 watchpoints
 
 Ajuste o caminho do openocd no eclipse, vá ao menu do eclipse **Window -&gt; Preferences -&gt; MCU -&gt; Global OpenOCD Path**
 
-4. Instalação e Configuração do Eclipse
+# 4. Instalação e Configuração do Eclipse
 ---------------------------------------
 
 Faça o download do eclipse com o plugin GNU MCU Ecipse já instalados:
